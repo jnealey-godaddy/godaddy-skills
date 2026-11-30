@@ -1,0 +1,3 @@
+interface:
+  display_name: "GoDaddy API"
+  short_description: "Integrate with and troubleshoot GoDaddy APIs"

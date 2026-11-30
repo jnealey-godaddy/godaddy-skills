@@ -1,0 +1,3 @@
+interface:
+  display_name: "GoDaddy Email"
+  short_description: "Check eligibility and provision GoDaddy mailboxes"

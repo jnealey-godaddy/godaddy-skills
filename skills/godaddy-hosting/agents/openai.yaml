@@ -1,0 +1,3 @@
+interface:
+  display_name: "GoDaddy Hosting"
+  short_description: "Deploy and manage Node.js and WordPress apps"

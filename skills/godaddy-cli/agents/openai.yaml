@@ -1,0 +1,3 @@
+interface:
+  display_name: "GoDaddy CLI"
+  short_description: "Set up, explore, and script the gddy CLI"

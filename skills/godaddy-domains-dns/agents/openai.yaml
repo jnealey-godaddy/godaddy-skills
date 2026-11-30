@@ -1,0 +1,3 @@
+interface:
+  display_name: "GoDaddy Domains and DNS"
+  short_description: "Work with domains, DNS records, and nameservers"
